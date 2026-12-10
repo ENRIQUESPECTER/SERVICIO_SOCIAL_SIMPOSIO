@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FES CUAUTITLAN C4 EVENTOS</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css">
+    <!-- Basic Icons -->
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css" rel="stylesheet">
+    <!-- Tu CSS personalizado -->
+    <link rel="stylesheet" href="Css/interfaz_usuario.css">
+    <style>
+        body {
+            height: 100%;
+            background: linear-gradient(135deg, #0a7eeb, #c0902a);
+            margin: 0;
+            padding: 0;
+        }
+        /* Estilos adicionales (pueden complementar los existentes) */
+        .carousel-item img { height: 400px; object-fit: cover; }
+        .stats-card { background: #f8f9fa; border-radius: 10px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); text-align: center; }
+        .stats-number { font-size: 2.5rem; font-weight: bold; color: #293e6b; }
+        .card { transition: transform 0.3s; margin-bottom: 20px; }
+        .card:hover { transform: translateY(-5px); }
+        .btn-primary { background-color: #293e6b; border-color: #293e6b; }
+        .btn-primary:hover { background-color: #1a2b4a; border-color: #1a2b4a; }
+        .colordorado { background-color: #D59F0F !important; }
+        .colorazul { background-color: #293e6b !important; }
+        section {
+            padding: 30px 0;
+            overflow: hidden;
+            text-align:justify;
+            font-size: 18px;
+        }
+
+        .section-bg {
+        background-color: #efefef;
+        }
+
+        .section-azul {
+        background-color: #08245a;
+        }
+
+        .section-title {
+            margin-top: 30px;
+            margin-bottom: 20px;
+        }
+        .section-title h2 {
+            font-size: 26px;
+            font-weight: 600;
+            padding-bottom: 0;
+            color: #08245a;
+        }
+        .section-title p {
+        margin-bottom: 0;
+        }
+        .section p {
+        text-align:justify;
+        font-size: 18px;
+        }
+        .services .icon-box {
+            text-align: center;
+            padding: 80px 20px;
+            transition: all ease-in-out 0.3s;
+            box-shadow: 0px 2px 15px rgba(0, 0, 0, 0.1);
+            }
+
+            .services .icon-box .icon {
+            margin: 0 auto;
+            width: 64px;
+            height: 64px;
+            background: #08245a;
+            transition: all 0.3s ease-out 0s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            transform-style: preserve-3d;
+            }
+
+            .services .icon-box .icon i {
+            color: #fff;
+            font-size: 28px;
+            }
+
+            .services .icon-box .icon::before {
+            position: absolute;
+            content: "";
+            left: -8px;
+            top: -8px;
+            height: 100%;
+            width: 100%;
+            background: #a9a9a9;
+            transition: all 0.3s ease-out 0s;
+            transform: translateZ(-1px);
+            }
+
+            .services .icon-box h4 {
+            font-weight: 600;
+            margin-bottom: 15px;
+            font-size: 22px;
+            }
+
+            .services .icon-box h4 a {
+            color: #191919;
+            }
+
+            .services .icon-box p {
+            line-height: 24px;
+            font-size: 18px;
+            margin-bottom: 0;
+            }
+
+            .services .icon-box:hover {
+            border-color: #08245a;
+            padding: 70px 20px 90px 20px;
+            }
+
+            .services .icon-box:hover .icon {
+            background: #fff;
+            }
+
+            .services .icon-box:hover .icon i {
+            color: #08245a;
+            }
+
+            .services .icon-box:hover .icon::before {
+            background: #08245a;
+            }
+
+            .services .icon-box:hover h4 a,
+            .services .icon-box:hover p {
+            color: #fff;
+            }
+            .services .icon-box img {
+                height: 12rem;
+                width: 12rem;
+            }
+            .services h2 {
+                margin-top: 2rem;
+            }
+            .services a {
+                color: black;
+            }
+    </style>
+</head>
+<body>
+    <!-- Navbar (puedes incluir la que ya tienes en includes/navbar.php, pero por ahora la dejamos simple) -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav" style="background-color: #293e6b;">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#inicio">
+                <i class="fas fa-calculator me-2"></i>UNAM FES CUAUTITLAN C4
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="home.html"><i class="fas fa-home me-1"></i>Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="red_universitaria.php"><i class="fas fa-chalkboard me-1"></i>Red Universitaria de Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="convocatoria.php"><i class="fas fa-scroll me-1"></i>Convocatoria</a></li>
+                    <li class="nav-item"><a class="nav-link" href="empresas.html"><i class="fas fa-address-card me-1"></i>Empresas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="simposio.php"><i class="fas fa-calendar me-1"></i>Eventos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contactanos.php"><i class="fas fa-phone me-1"></i>Contactanos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+<!-- Espaciado para el menú fijo -->
+    <div style="height: 76px;" id="inicio"></div>
+
+<section class="container mt-4">
+    <div class="row mb-4">
+        <div class="col-lg-12">
+            <h2 class="colorazul text-white p-3 rounded mb-4 text-center">SELCCIONA EL EVENTO PARA ACCEDER</h2>
+            <div class="main-content p-4 bg-light services">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-4 col-md-6 d-flex mt-4 mt-md-0 align-items-stretch aos-init aos-animate" data-aos="fade-up"><a href="simposio.php" style="text-decoration: none;">
+                            <div class="icon-box">
+                                <img src="Assets/FESC.jpg">
+                                <h2>EVENTO SIMPOSIO</h2>
+                            </div></a>
+                        </div>
+                        <div class="col-lg-4 col-md-6 d-flex mt-4 mt-md-0 align-items-stretch aos-init aos-animate services" data-aos="fade-up" data-aos-delay="150"><a href="hackathon.php" style="text-decoration: none;">
+                            <div class="icon-box">
+                                <img src="Assets/AKAZA GOKU.jpg" style="height: 12rem; width: 18rem;">
+                                <h2>EVENTO HACKATHON</h2>
+                            </div></a>
+                        </div>
+                        <div class="col-lg-4 col-md-6 d-flex mt-4 mt-md-0 align-items-stretch aos-init aos-animate services" data-aos="fade-up"><a href="eventorally.php" style="text-decoration: none;">
+                            <div class="icon-box">
+                                <img src="Assets/SATORU AURA.jpg">
+                                <h2>EVENTO DE RALLY</h2>
+                            </div></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
